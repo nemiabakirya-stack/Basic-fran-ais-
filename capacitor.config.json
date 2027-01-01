@@ -1,0 +1,6 @@
+{
+  "appId": "app.basicfrancais.learn",
+  "appName": "Basic français",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
